@@ -8,6 +8,8 @@ Carrer del Comandant Benítez, 26, 08028. Tel. 93 681 62 12 (Google Maps). 4,8 a
 ## D'on surt cada cosa
 - Serveis, marques, horari i 17 fotos: fitxa de Treatwell (ara no hi accepten reserves; els preus de Treatwell eren tots de 10 € i no es fan servir)
 - Foto del mural: Google Maps
+- Descripció de l'equip i del local, i valoració 5,0 (3 opinions verificades): Treatwell
+- Transport (metro, bus i Bicing): parades d'OpenStreetMap; els minuts a peu són aproximats (80 m per minut)
 
 No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la web com a espai pendent o amb un enllaç per trucar.
 
@@ -16,6 +18,8 @@ No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la 
 - [ ] Preus
 - [ ] Marques amb què treballen (Treatwell deia JC Colors, Cabeza Negra, Nirvel, Olaplex, Wella, Schwarzkopf; a les fotos surt Crazy Color)
 - [ ] Avís legal i privacitat
+- [ ] Les opinions de Treatwell són de fa més de tres anys
+- [ ] La guia del color fantasia és informació general
 
 ## Com editar-la
 - El text és a `src/pagina.html`, amb les dues llengües juntes: `[[text en català||texto en castellano]]`.

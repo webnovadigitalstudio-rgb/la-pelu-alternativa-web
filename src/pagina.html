@@ -16,7 +16,7 @@
 :root{--bg:#fff8ef;--surface:#fff;--ink:#141414;--muted:#5b5b5b;--line:#141414;--accent:#ff3d8b;--accent-ink:#141414;--teal:#14a3a3;--red:#e63027;--yellow:#ffd23a;--radius:14px;--btn-radius:999px;--font-display:'Bungee',Impact,sans-serif;--font-body:'Space Grotesk',system-ui,sans-serif;--display-weight:400;--display-track:0}
 .top{border-bottom:2px solid var(--ink)}
 .brand{display:block;font-family:var(--font-display);font-size:1.15rem;line-height:1.05}
-.brand span{color:var(--teal)}
+.brand span{color:#0b6e6e}
 .btn{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
 .btn-line{background:#fff;color:var(--ink)}
@@ -25,7 +25,7 @@
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,60px);align-items:center}
 @media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
 .hero h1{font-size:clamp(2.1rem,6.4vw,4rem);line-height:.98;margin-bottom:20px}
-.hero h1 .t{color:var(--teal)}
+.hero h1 .t{color:#0f8585}
 .hero h1 .p{color:var(--accent);display:inline-block;transform:rotate(-3deg)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
 .chips span{border:2px solid var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;font-size:.88rem;background:#fff}
@@ -34,7 +34,7 @@
 .collage img{position:absolute;object-fit:cover;border:3px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink)}
 .collage .c1{inset:0 18% 22% 0;transform:rotate(-3deg)}
 .collage .c2{width:52%;height:46%;right:0;bottom:0;transform:rotate(4deg)}
-.collage .sticker{position:absolute;left:-6px;bottom:6%;background:var(--accent);color:#fff;border:3px solid var(--ink);border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-family:var(--font-display);font-size:1rem;line-height:1.05;transform:rotate(-12deg);box-shadow:4px 4px 0 var(--ink)}
+.collage .sticker{position:absolute;left:-6px;bottom:6%;background:var(--accent);color:var(--ink);border:3px solid var(--ink);border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-family:var(--font-display);font-size:1rem;line-height:1.05;transform:rotate(-12deg);box-shadow:4px 4px 0 var(--ink)}
 h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
 .marquee{background:var(--ink);color:var(--yellow);overflow:hidden;white-space:nowrap;border-block:2px solid var(--ink);padding:14px 0;font-family:var(--font-display);font-size:1.15rem}
 .marquee div{display:inline-block;animation:mq 28s linear infinite;padding-left:100%}
@@ -71,6 +71,30 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
 .where img{border:2px solid var(--ink);border-radius:var(--radius);margin-bottom:18px;max-height:340px;object-fit:cover;width:100%}
 .foot{border-top:2px solid var(--ink)}
 .dock .btn{box-shadow:none}
+.eyebrow{color:#0b6e6e}
+.team{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+@media (max-width:900px){.team{grid-template-columns:1fr}}
+.team img{border:3px solid var(--ink);border-radius:var(--radius);box-shadow:8px 8px 0 var(--accent);aspect-ratio:3/4;object-fit:cover;width:100%}
+.brandlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.brandlist span{border:2px solid var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;background:#fff}
+.fx{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+@media (max-width:900px){.fx{grid-template-columns:1fr}}
+.fx div{border:2px solid var(--ink);border-radius:var(--radius);padding:22px;background:#fff}
+.fx div:nth-child(3n+1){background:#ffe0ec}.fx div:nth-child(3n+2){background:#c9f1ef}.fx div:nth-child(3n){background:#fff3c2}
+.fx h3{font-size:1.15rem;margin-bottom:8px}
+.fx p{margin:0}
+.revs{display:grid;grid-template-columns:auto 1fr;gap:24px 40px;align-items:center;border:2px solid var(--ink);border-radius:var(--radius);background:#fff;padding:28px;box-shadow:6px 6px 0 var(--ink)}
+@media (max-width:760px){.revs{grid-template-columns:1fr}}
+.revs .n{font-family:var(--font-display);font-size:4.4rem;line-height:1}
+.bars{display:grid;gap:10px}
+.bars div{display:grid;grid-template-columns:110px 1fr 36px;gap:12px;align-items:center;font-weight:600}
+.bars i{display:block;height:12px;border-radius:999px;background:var(--teal);border:2px solid var(--ink)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+@media (max-width:760px){.strip{grid-template-columns:1fr 1fr}}
+.strip a{border:2px solid var(--ink);border-radius:12px;overflow:hidden;aspect-ratio:1;display:block}
+.strip img{width:100%;height:100%;object-fit:cover}
+.tr{border:2px solid var(--ink)}
+.tr .ic{background:var(--accent);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -91,7 +115,7 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow" style="color:var(--teal)">Comandant Benítez, 26 · Les Corts</span>
+      <span class="eyebrow">Comandant Benítez, 26 · Les Corts</span>
       <h1>[[Cabell amb <span class="t">molta</span> <span class="p">personalitat</span>||Pelo con <span class="t">mucha</span> <span class="p">personalidad</span>]]</h1>
       <p class="lead" style="color:var(--ink)">[[Color fantasia, balayage, rastes, trenes i talls de tota mena. Un saló lluminós i acollidor on et sentiràs com a casa.||Color fantasía, balayage, rastas, trenzas y cortes de todo tipo. Un salón luminoso y acogedor donde te sentirás como en casa.]]</p>
       <div class="chips"><span>★ 4,8 Google</span><span>[[Espai amigable LGTBIQ+||Espacio amigable LGTBIQ+]]</span><span>[[Accessible amb cadira de rodes||Accesible en silla de ruedas]]</span></div>
@@ -112,7 +136,7 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
 
 <section id="serveis">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--accent)">[[Carta de serveis||Carta de servicios]]</span>
+    <span class="eyebrow">[[Carta de serveis||Carta de servicios]]</span>
     <h2>[[Tot el que fem||Todo lo que hacemos]]</h2>
     <div class="svc">
       <div class="box reveal"><h3>[[Color||Color]]</h3><ul><li>[[Color complet i d'arrel||Color completo y de raíz]]</li><li>[[Color fantasia||Color fantasía]]</li><li>[[Decoloració||Decoloración]]</li><li>[[Metxes i balayage||Mechas y balayage]]</li></ul></div>
@@ -128,7 +152,7 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
 
 <section id="salo" style="padding-top:0">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--teal)">[[Passa, passa||Pasa, pasa]]</span>
+    <span class="eyebrow">[[Passa, passa||Pasa, pasa]]</span>
     <h2>[[El saló||El salón]]</h2>
     <div class="gal">
       <a class="w h" href="{{R}}img/p01.jpg" data-lightbox><img src="{{R}}img/p01.jpg" alt="[[El saló amb les cadires i els miralls||El salón con las sillas y los espejos]]" loading="lazy" width="720" height="480"></a>
@@ -142,6 +166,58 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
       <a class="w" href="{{R}}img/p12.jpg" data-lightbox><img src="{{R}}img/p12.jpg" alt="[[Quadre de furgonetes clàssiques||Cuadro de furgonetas clásicas]]" loading="lazy" width="720" height="480"></a>
       <a href="{{R}}img/p13.jpg" data-lightbox><img src="{{R}}img/p13.jpg" alt="[[Productes d'acabat||Productos de acabado]]" loading="lazy" width="720" height="480"></a>
       <a href="{{R}}img/p02.jpg" data-lightbox><img src="{{R}}img/p02.jpg" alt="[[Vista del saló des del fons||Vista del salón desde el fondo]]" loading="lazy" width="720" height="480"></a>
+    </div>
+  </div>
+</section>
+
+<section id="equip" style="padding-top:0">
+  <div class="wrap team">
+    <img class="reveal" src="{{R}}img/p09.jpg" alt="[[La perruquera amb les tisores al saló||La peluquera con las tijeras en el salón]]" loading="lazy" width="720" height="480">
+    <div class="reveal">
+      <span class="eyebrow">[[Qui et pentina||Quién te peina]]</span>
+      <h2>[[Un equip que viu la perruqueria||Un equipo que vive la peluquería]]</h2>
+      <p class="lead" style="color:var(--ink)">[[Com diu el nom, aquí la decoració i els tractaments són diferents. L'equip coneix a fons l'ofici i està al dia dels tractaments i talls que es porten, sense perdre el tracte de barri.||Como dice el nombre, aquí la decoración y los tratamientos son diferentes. El equipo conoce a fondo el oficio y está al día de los tratamientos y cortes que se llevan, sin perder el trato de barrio.]]</p>
+      <p>[[Un saló lluminós, amb furgonetes clàssiques a les parets, cadires de vaca i molt de color. A tocar del Camp Nou.||Un salón luminoso, con furgonetas clásicas en las paredes, sillas de vaca y mucho color. Al lado del Camp Nou.]]</p>
+      <div class="brandlist"><span>Olaplex</span><span>Wella</span><span>Schwarzkopf</span><span>Nirvel</span><span>Crazy Color</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fantasia" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">[[Abans de tenyir-te de blau||Antes de teñirte de azul]]</span>
+    <h2>[[Color fantasia: el que has de saber||Color fantasía: lo que tienes que saber]]</h2>
+    <div class="fx">
+      <div class="reveal"><h3>[[Primer, aclarir||Primero, aclarar]]</h3><p>[[Perquè un rosa o un turquesa llueixin, sovint cal decolorar abans la zona.||Para que un rosa o un turquesa luzcan, a menudo hay que decolorar antes la zona.]]</p></div>
+      <div class="reveal"><h3>[[Es va apagant||Se va apagando]]</h3><p>[[Els colors fantasia perden intensitat amb els rentats: és normal i forma part del joc.||Los colores fantasía pierden intensidad con los lavados: es normal y forma parte del juego.]]</p></div>
+      <div class="reveal"><h3>[[Aigua freda||Agua fría]]</h3><p>[[Rentar amb aigua freda o tèbia i un xampú suau ajuda que el color duri més.||Lavar con agua fría o tibia y un champú suave ayuda a que el color dure más.]]</p></div>
+      <div class="reveal"><h3>[[Compte amb el coixí||Cuidado con la almohada]]</h3><p>[[Els primers dies el pigment pot tacar tovalloles i fundes clares.||Los primeros días el pigmento puede manchar toallas y fundas claras.]]</p></div>
+      <div class="reveal"><h3>[[Cabell cuidat||Cabello cuidado]]</h3><p>[[Amb tractaments com Olaplex, el cabell aguanta millor la decoloració.||Con tratamientos como Olaplex, el cabello aguanta mejor la decoloración.]]</p></div>
+      <div class="reveal"><h3>[[Ho parlem abans||Lo hablamos antes]]</h3><p>[[Porta fotos de la idea i et diem com arribar-hi des del teu color.||Trae fotos de la idea y te decimos cómo llegar desde tu color.]]</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="opinions" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">[[Opinions||Opiniones]]</span>
+    <h2>[[Què en diuen||Qué dicen]]</h2>
+    <div class="revs reveal" style="margin-top:26px">
+      <div><span class="n">4,8</span><br><span>★ Google</span></div>
+      <div>
+        <p style="margin:0 0 14px">[[A Treatwell, les opinions verificades de clients li donen un 5 de 5 en tots els apartats:||En Treatwell, las opiniones verificadas de clientes le dan un 5 de 5 en todos los apartados:]]</p>
+        <div class="bars">
+          <div><span>[[Ambient||Ambiente]]</span><i></i><span>5,0</span></div>
+          <div><span>[[Neteja||Limpieza]]</span><i></i><span>5,0</span></div>
+          <div><span>[[Personal||Personal]]</span><i></i><span>5,0</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="strip">
+      <a href="{{R}}img/p03.jpg" data-lightbox><img src="{{R}}img/p03.jpg" alt="[[El saló amb el sofà vermell al fons||El salón con el sofá rojo al fondo]]" loading="lazy" width="720" height="480"></a>
+      <a href="{{R}}img/p04.jpg" data-lightbox><img src="{{R}}img/p04.jpg" alt="[[Cadira de tall blanca davant del mirall||Silla de corte blanca frente al espejo]]" loading="lazy" width="720" height="480"></a>
+      <a href="{{R}}img/p07.jpg" data-lightbox><img src="{{R}}img/p07.jpg" alt="[[Rentacaps blau i lila||Lavacabezas azul y lila]]" loading="lazy" width="720" height="480"></a>
+      <a href="{{R}}img/p09.jpg" data-lightbox><img src="{{R}}img/p09.jpg" alt="[[La perruquera somrient amb les tisores||La peluquera sonriendo con las tijeras]]" loading="lazy" width="720" height="480"></a>
     </div>
   </div>
 </section>
@@ -180,6 +256,32 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1}
       <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=La%20Pelu%20Alternativa%2C%20Carrer%20del%20Comandant%20Ben%C3%ADtez%2026%2C%20Barcelona" target="_blank" rel="noopener">[[Com arribar||Cómo llegar]]</a>
     </div>
     <iframe class="map reveal" title="[[Mapa||Mapa]]" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.1222%2C41.3779%2C2.1302%2C41.3828&amp;layer=mapnik&amp;marker=41.38037%2C2.12618"></iframe>
+  </div>
+</section>
+
+<section style="padding-top:0" id="arribar">
+  <div class="wrap">
+    <div class="transit" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+      <div class="tr reveal"><span class="ic">M</span><span class="t"><b>Les Corts</b><small><span class="ln l3">L3</span></small></span><span class="min">≈ 7 min</span></div>
+      <div class="tr reveal"><span class="ic">M</span><span class="t"><b>Badal</b><small><span class="ln l5">L5</span></small></span><span class="min">≈ 8 min</span></div>
+      <div class="tr reveal"><span class="ic">BUS</span><span class="t"><b>[[Estadi del FC Barcelona||Estadio del FC Barcelona]]</b><small><span class="ln b">175</span><span class="ln b">M12</span><span class="ln b">H8</span></small></span><span class="min">≈ 1 min</span></div>
+      <div class="tr reveal"><span class="ic">BICI</span><span class="t"><b>Bicing 199</b><small>Mejía Lequerica, 2</small></span><span class="min">≈ 2 min</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="narrow">
+    <span class="eyebrow">[[Dubtes||Dudas]]</span>
+    <h2>[[Preguntes freqüents||Preguntas frecuentes]]</h2>
+    <div class="faq" style="margin-top:22px">
+      <details><summary>[[Com demano hora?||¿Cómo pido hora?]]</summary><div class="a"><p>[[Per telèfon al 93 681 62 12. Ara mateix no agafem reserves per Treatwell.||Por teléfono al 93 681 62 12. Ahora mismo no cogemos reservas por Treatwell.]]</p></div></details>
+      <details><summary>[[Feu rastes i trenes afro?||¿Hacéis rastas y trenzas afro?]]</summary><div class="a"><p>[[Sí: rastes, arranjament d'arrel, trenes afro i trenes de boxejador.||Sí: rastas, arreglo de raíz, trenzas afro y trenzas de boxeador.]]</p></div></details>
+      <details><summary>[[Feu allisats de keratina?||¿Hacéis alisados de keratina?]]</summary><div class="a"><p>[[Sí, per a cabell curt, mitja melena i llarg.||Sí, para pelo corto, media melena y largo.]]</p></div></details>
+      <details><summary>[[És un espai amigable LGTBIQ+?||¿Es un espacio amigable LGTBIQ+?]]</summary><div class="a"><p>[[Sí, i també és accessible amb cadira de rodes.||Sí, y también es accesible en silla de ruedas.]]</p></div></details>
+      <details><summary>[[Talleu a nens?||¿Cortáis a niños?]]</summary><div class="a"><p>[[Sí, fem talls per a nens, nenes i adolescents.||Sí, hacemos cortes para niños, niñas y adolescentes.]]</p></div></details>
+      <details><summary>[[On sou?||¿Dónde estáis?]]</summary><div class="a"><p>[[Al carrer del Comandant Benítez, 26, a tocar de la parada de bus de l'Estadi del FC Barcelona (175 i M12).||En la calle Comandant Benítez, 26, junto a la parada de bus del Estadio del FC Barcelona (175 y M12).]]</p></div></details>
+    </div>
   </div>
 </section>
 </main>
